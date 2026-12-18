@@ -1,0 +1,1270 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "ancientgold_spear_11",
+  "model_identifier": "cosmetics:ancientgold_spear_11",
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "resolution": {
+    "width": 64,
+    "height": 64
+  },
+  "elements": [
+    {
+      "name": "枪尾破甲晶锥",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.45,
+        -5.4,
+        7.45
+      ],
+      "to": [
+        8.55,
+        -2,
+        8.55
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        -3.7,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            7.9411764705882355,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            8.029411764705882,
+            8,
+            9.970588235294118,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            7.9411764705882355,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            8.029411764705882,
+            8,
+            9.970588235294118,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            7.9411764705882355,
+            10.588235294117649
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            7.9411764705882355,
+            10.588235294117649
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e0d11856-1a03-4636-aad2-5e601a034699"
+    },
+    {
+      "name": "枪尾金环座",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.9,
+        -2.4,
+        6.9
+      ],
+      "to": [
+        9.1,
+        -0.6,
+        9.1
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        8,
+        -1.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            12,
+            6.545454545454547
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            0,
+            12,
+            6.545454545454547
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            12,
+            6.545454545454547
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            12,
+            6.545454545454547
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            12,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            12,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "9ef20d70-ef08-45c4-a1fa-e8b4ef08e627"
+    },
+    {
+      "name": "暗钢超长圣枪杆",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.35,
+        -0.8,
+        7.35
+      ],
+      "to": [
+        8.65,
+        18.6,
+        8.65
+      ],
+      "autouv": 0,
+      "color": 2,
+      "origin": [
+        8,
+        8.9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            0.5,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            2.75,
+            8,
+            3.25,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            0.5,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            2.75,
+            8,
+            3.25,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            0.5,
+            8.536082474226804
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            0.5,
+            8.536082474226804
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "593fe662-19b1-458e-a08e-f3ec19b115f1"
+    },
+    {
+      "name": "下段握持金环",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7,
+        4.2,
+        7
+      ],
+      "to": [
+        9,
+        5.5,
+        9
+      ],
+      "autouv": 0,
+      "color": 3,
+      "origin": [
+        8,
+        4.85,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            12,
+            5.199999999999999
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            0,
+            12,
+            5.199999999999999
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            12,
+            5.199999999999999
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            12,
+            5.199999999999999
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            12,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            12,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "d712c1e9-d0b6-43b5-a7a4-d25cd0b61418"
+    },
+    {
+      "name": "中段止手钢环",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7,
+        9.6,
+        7
+      ],
+      "to": [
+        9,
+        10.9,
+        9
+      ],
+      "autouv": 0,
+      "color": 4,
+      "origin": [
+        8,
+        10.25,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            0,
+            16,
+            5.200000000000003
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            12,
+            0,
+            16,
+            5.200000000000003
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            0,
+            16,
+            5.200000000000003
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            0,
+            16,
+            5.200000000000003
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            12,
+            0,
+            16,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            0,
+            16,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c0fda09c-8cb9-4e60-ac44-defc8cb97ec3"
+    },
+    {
+      "name": "枪首重甲承口",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.5,
+        17.6,
+        6.6
+      ],
+      "to": [
+        9.5,
+        19.8,
+        9.4
+      ],
+      "autouv": 0,
+      "color": 5,
+      "origin": [
+        8,
+        18.700000000000003,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            0,
+            16,
+            5.8666666666666645
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            12,
+            0,
+            15.733333333333334,
+            5.8666666666666645
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            0,
+            16,
+            5.8666666666666645
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            0,
+            15.733333333333334,
+            5.8666666666666645
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            12,
+            0,
+            16,
+            7.466666666666669
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            0,
+            16,
+            7.466666666666669
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "edaff309-9a7b-4a45-a7d4-f94c9a7b0aa8"
+    },
+    {
+      "name": "枪首横翼金格",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.4,
+        18.4,
+        7
+      ],
+      "to": [
+        11.6,
+        20,
+        9
+      ],
+      "autouv": 0,
+      "color": 6,
+      "origin": [
+        8,
+        19.2,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            12,
+            1.7777777777777795
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            8.166666666666666,
+            0,
+            9.833333333333332,
+            1.7777777777777795
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            12,
+            1.7777777777777795
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            8.166666666666666,
+            0,
+            9.833333333333332,
+            1.7777777777777795
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            12,
+            2.2222222222222223
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            12,
+            2.2222222222222223
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f704c3f0-7c26-4aa4-ab22-e9547c262b07"
+    },
+    {
+      "name": "左翼护锋",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        3,
+        19.1,
+        7.3
+      ],
+      "to": [
+        5.2,
+        22.4,
+        8.7
+      ],
+      "autouv": 0,
+      "color": 7,
+      "origin": [
+        4.8,
+        19.3,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            10.000000000000004,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            7.727272727272727,
+            0,
+            10.272727272727273,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            10.000000000000004,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            7.727272727272727,
+            0,
+            10.272727272727273,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            10.000000000000004,
+            3.3939393939393954
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            10.000000000000004,
+            3.3939393939393954
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e68540aa-0573-4d1e-a3f6-3db405737d81"
+    },
+    {
+      "name": "右翼护锋",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        10.8,
+        19.1,
+        7.3
+      ],
+      "to": [
+        13,
+        22.4,
+        8.7
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        11.2,
+        19.3,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            10.000000000000004,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            7.727272727272727,
+            0,
+            10.272727272727273,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            10.000000000000004,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            7.727272727272727,
+            0,
+            10.272727272727273,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            10.000000000000004,
+            3.3939393939393954
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            10.000000000000004,
+            3.3939393939393954
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b048aaab-654d-4d8b-a505-4720654dedee"
+    },
+    {
+      "name": "菱形圣枪主刃",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.7,
+        19.6,
+        7.32
+      ],
+      "to": [
+        9.3,
+        24.8,
+        8.68
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        8,
+        22.200000000000003,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            3.0000000000000013,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            2.2153846153846155,
+            0,
+            3.784615384615384,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            3.0000000000000013,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            2.2153846153846155,
+            0,
+            3.784615384615384,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            3.0000000000000013,
+            2.0923076923076915
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            3.0000000000000013,
+            2.0923076923076915
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "4cb38b07-5aba-42a3-a609-79a45abaf306"
+    },
+    {
+      "name": "收束枪锋肩",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.15,
+        24.2,
+        7.48
+      ],
+      "to": [
+        8.85,
+        27.6,
+        8.52
+      ],
+      "autouv": 0,
+      "color": 2,
+      "origin": [
+        8,
+        25.9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            8,
+            13.999999999999998,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            13.388235294117647,
+            8,
+            14.61176470588235,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            8,
+            13.999999999999998,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            13.388235294117647,
+            8,
+            14.61176470588235,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            12,
+            8,
+            13.999999999999998,
+            10.447058823529408
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            8,
+            13.999999999999998,
+            10.447058823529408
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8cb5e096-4b75-410a-a7c0-d19c4b75316d"
+    },
+    {
+      "name": "枪脊流光血槽",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.6,
+        19.8,
+        7.18
+      ],
+      "to": [
+        8.4,
+        26.8,
+        8.82
+      ],
+      "autouv": 0,
+      "color": 3,
+      "origin": [
+        8,
+        23.3,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            6.685714285714287,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            8.297142857142857,
+            8,
+            9.702857142857143,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            6.685714285714287,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            8.297142857142857,
+            8,
+            9.702857142857143,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            6.685714285714287,
+            9.874285714285715
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            6.685714285714287,
+            9.874285714285715
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "7fe5dca0-90c2-448c-af27-782c90c2a4ef"
+    },
+    {
+      "name": "圣枪破甲锋尖",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.48,
+        27,
+        7.62
+      ],
+      "to": [
+        8.52,
+        30.2,
+        8.38
+      ],
+      "autouv": 0,
+      "color": 4,
+      "origin": [
+        8,
+        28.6,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            7.949999999999999,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            8.2875,
+            8,
+            9.712500000000002,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            7.949999999999999,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            8.2875,
+            8,
+            9.712500000000002,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            7.949999999999999,
+            9.900000000000002
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            7.949999999999999,
+            9.900000000000002
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "579477fa-3ce4-426e-ab70-a5943ce4d2d1"
+    }
+  ],
+  "outliner": [
+    "e0d11856-1a03-4636-aad2-5e601a034699",
+    "9ef20d70-ef08-45c4-a1fa-e8b4ef08e627",
+    "593fe662-19b1-458e-a08e-f3ec19b115f1",
+    "d712c1e9-d0b6-43b5-a7a4-d25cd0b61418",
+    "c0fda09c-8cb9-4e60-ac44-defc8cb97ec3",
+    "edaff309-9a7b-4a45-a7d4-f94c9a7b0aa8",
+    "f704c3f0-7c26-4aa4-ab22-e9547c262b07",
+    "e68540aa-0573-4d1e-a3f6-3db405737d81",
+    "b048aaab-654d-4d8b-a505-4720654dedee",
+    "4cb38b07-5aba-42a3-a609-79a45abaf306",
+    "8cb5e096-4b75-410a-a7c0-d19c4b75316d",
+    "7fe5dca0-90c2-448c-af27-782c90c2a4ef",
+    "579477fa-3ce4-426e-ab70-a5943ce4d2d1"
+  ],
+  "textures": [
+    {
+      "path": "ancientgold_spear_11.png",
+      "name": "ancientgold_spear_11.png",
+      "folder": "item",
+      "namespace": "cosmetics",
+      "id": "0",
+      "width": 64,
+      "height": 64,
+      "uv_width": 64,
+      "uv_height": 64,
+      "particle": true,
+      "visible": true,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "a12a548e-7867-474e-a94d-73c0786727b1",
+      "source": "data:image/png;base64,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"
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        1
+      ],
+      "scale": [
+        1.1,
+        1.1,
+        1.1
+      ]
+    }
+  }
+}

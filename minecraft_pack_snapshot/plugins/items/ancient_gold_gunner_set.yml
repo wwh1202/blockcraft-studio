@@ -1,0 +1,10 @@
+# MC 1.21.11 时装穿戴 配置
+items:
+  cosmetics:ancient_gold_gunner_set:
+    display-name: "古圣金灵 · 装备动态流光 & 换弹全套"
+    material: paper
+    custom-model-data: 40000
+    model: "cosmetics:item/ancient_gold_gunner_set"
+    components:
+      minecraft:equippable:
+        slot: head

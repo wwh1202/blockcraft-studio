@@ -1,0 +1,1828 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "ancientgold_rifle_0",
+  "model_identifier": "cosmetics:ancientgold_rifle_0",
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "resolution": {
+    "width": 64,
+    "height": 64
+  },
+  "elements": [
+    {
+      "name": "象牙金镶枪托",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.8,
+        5.2,
+        9.8
+      ],
+      "to": [
+        9.2,
+        9.4,
+        17.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        7.300000000000001,
+        13.65
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            1.8701298701298699,
+            12.363636363636363
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            6,
+            12.363636363636363
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            1.8701298701298699,
+            12.363636363636363
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            6,
+            12.363636363636363
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            1.8701298701298699,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            1.8701298701298699,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "46dcddd5-16ac-4f35-a070-52e016ac8f98"
+    },
+    {
+      "name": "金铸枪托护板",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.6,
+        4.8,
+        16.8
+      ],
+      "to": [
+        9.4,
+        9.6,
+        17.9
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        8,
+        7.199999999999999,
+        17.35
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            3.500000000000001,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            2.3125000000000013,
+            0,
+            3.6874999999999987,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            3.500000000000001,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            2.3125000000000013,
+            0,
+            3.6874999999999987,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            3.500000000000001,
+            1.83333333333333
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            3.500000000000001,
+            1.83333333333333
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "89299b72-1056-4a8a-a97f-01f810569aed"
+    },
+    {
+      "name": "战术暗钢斜握把",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7,
+        2,
+        8.8
+      ],
+      "to": [
+        9,
+        6.2,
+        10.8
+      ],
+      "autouv": 0,
+      "color": 2,
+      "origin": [
+        8,
+        5.8,
+        9.8
+      ],
+      "rotation": [
+        22.5,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            8.857142857142858,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            7.571428571428571,
+            0,
+            10.428571428571427,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            8.857142857142858,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            7.571428571428571,
+            0,
+            10.428571428571427,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            8.857142857142858,
+            3.8095238095238093
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            8.857142857142858,
+            3.8095238095238093
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "692fd952-43d8-44aa-aaf7-0df843d8d50d"
+    },
+    {
+      "name": "握把金箍承座",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.8,
+        5.2,
+        8.6
+      ],
+      "to": [
+        9.2,
+        6.3,
+        10.7
+      ],
+      "autouv": 0,
+      "color": 3,
+      "origin": [
+        8,
+        5.75,
+        9.649999999999999
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            6,
+            3.666666666666666
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            5.25,
+            3.666666666666666
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            6,
+            3.666666666666666
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            5.25,
+            3.666666666666666
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            6,
+            7
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            6,
+            7
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8989a544-af15-41b0-a69c-e4f4af154213"
+    },
+    {
+      "name": "象牙下机匣导槽",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.5,
+        5.4,
+        1.2
+      ],
+      "to": [
+        9.5,
+        6.8,
+        10
+      ],
+      "autouv": 0,
+      "color": 4,
+      "origin": [
+        8,
+        6.1,
+        5.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            2.0454545454545454,
+            9.272727272727272
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            6,
+            9.272727272727272
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            2.0454545454545454,
+            9.272727272727272
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            6,
+            9.272727272727272
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            2.0454545454545454,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            2.0454545454545454,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "12bfc1ef-c3a0-4a07-a11f-9be8c3a05a6a"
+    },
+    {
+      "name": "左绯红内弹仓框架",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        9.1,
+        6.6,
+        2.4
+      ],
+      "to": [
+        9.7,
+        9.8,
+        9.2
+      ],
+      "autouv": 0,
+      "color": 5,
+      "origin": [
+        9.399999999999999,
+        8.2,
+        5.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            0,
+            12.5,
+            3.764705882352943
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            12,
+            0,
+            16,
+            3.764705882352943
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            0,
+            12.5,
+            3.764705882352943
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            0,
+            16,
+            3.764705882352943
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            12,
+            0,
+            12.5,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            0,
+            12.5,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "4dbda898-2a2b-4f88-a796-07102a2bafeb"
+    },
+    {
+      "name": "右绯红内弹仓框架",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.3,
+        6.6,
+        2.4
+      ],
+      "to": [
+        6.9,
+        9.8,
+        9.2
+      ],
+      "autouv": 0,
+      "color": 6,
+      "origin": [
+        6.6,
+        8.2,
+        5.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            0,
+            12.5,
+            3.764705882352943
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            12,
+            0,
+            16,
+            3.764705882352943
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            0,
+            12.5,
+            3.764705882352943
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            0,
+            16,
+            3.764705882352943
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            12,
+            0,
+            12.5,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            0,
+            12.5,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b6fbac75-c7f9-4001-a102-ac74c7f90064"
+    },
+    {
+      "name": "金框下护木导轨",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.2,
+        6.2,
+        -3.5
+      ],
+      "to": [
+        9.8,
+        7.2,
+        9.8
+      ],
+      "autouv": 0,
+      "color": 7,
+      "origin": [
+        8,
+        6.7,
+        3.1500000000000004
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1.6240601503759402,
+            0.6015037593984962
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            6,
+            0.6015037593984962
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1.6240601503759402,
+            0.6015037593984962
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            6,
+            0.6015037593984962
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1.6240601503759402,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1.6240601503759402,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ab3ab617-7932-446f-a208-c278793274d2"
+    },
+    {
+      "name": "上翻金镶弹匣仓盖",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.1,
+        9.4,
+        2.6
+      ],
+      "to": [
+        9.9,
+        10.5,
+        9.1
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        9.95,
+        5.85
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            3.5076923076923086,
+            1.3538461538461535
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            6,
+            1.3538461538461535
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            3.5076923076923086,
+            1.3538461538461535
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            6,
+            1.3538461538461535
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            3.5076923076923086,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            3.5076923076923086,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "bb81a42f-42f3-4f53-a972-4b7c42f3efb6"
+    },
+    {
+      "name": "魔导能量弹 1",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.9,
+        7.3,
+        3.2
+      ],
+      "to": [
+        9.1,
+        8.7,
+        4.3
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        8,
+        8,
+        3.75
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            12,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            7.5,
+            8,
+            10.5,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            12,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            7.5,
+            8,
+            10.5,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            12,
+            12
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            12,
+            12
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "72350897-7283-4c1b-a0b6-048c72830c7e"
+    },
+    {
+      "name": "魔导能量弹 2",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.9,
+        7.3,
+        4.7
+      ],
+      "to": [
+        9.1,
+        8.7,
+        5.8
+      ],
+      "autouv": 0,
+      "color": 2,
+      "origin": [
+        8,
+        8,
+        5.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            12,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            7.5,
+            8,
+            10.5,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            12,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            7.5,
+            8,
+            10.5,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            12,
+            12
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            12,
+            12
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "16b49c99-d06d-4db9-a6d9-2120d06dbe1c"
+    },
+    {
+      "name": "魔导能量弹 3",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.9,
+        7.3,
+        6.2
+      ],
+      "to": [
+        9.1,
+        8.7,
+        7.3
+      ],
+      "autouv": 0,
+      "color": 3,
+      "origin": [
+        8,
+        8,
+        6.75
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            12,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            7.5,
+            8,
+            10.5,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            12,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            7.5,
+            8,
+            10.5,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            12,
+            12
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            12,
+            12
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "2478938b-93f5-46e7-a78d-256c93f5b74a"
+    },
+    {
+      "name": "魔导能量弹 4",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.9,
+        7.3,
+        7.7
+      ],
+      "to": [
+        9.1,
+        8.7,
+        8.8
+      ],
+      "autouv": 0,
+      "color": 4,
+      "origin": [
+        8,
+        8,
+        8.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            12,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            7.499999999999998,
+            8,
+            10.5,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            12,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            7.499999999999998,
+            8,
+            10.5,
+            13.09090909090909
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            12,
+            12.000000000000004
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            12,
+            12.000000000000004
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "5f891939-2d05-4a41-a28c-63782d057aa4"
+    },
+    {
+      "name": "象牙金边长枪管",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.2,
+        8.2,
+        -10.8
+      ],
+      "to": [
+        8.8,
+        9.5,
+        2.6
+      ],
+      "autouv": 0,
+      "color": 5,
+      "origin": [
+        8,
+        8.85,
+        -4.1000000000000005
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            0.7164179104477615,
+            8.776119402985074
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            6,
+            8.776119402985074
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            0.7164179104477615,
+            8.776119402985074
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            6,
+            8.776119402985074
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            0.7164179104477615,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            0.7164179104477615,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "4d2ee070-d440-4748-a96e-9738d44077ab"
+    },
+    {
+      "name": "枪管流光导槽",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.4,
+        7.3,
+        -9.8
+      ],
+      "to": [
+        8.6,
+        8.3,
+        2.4
+      ],
+      "autouv": 0,
+      "color": 6,
+      "origin": [
+        8,
+        7.800000000000001,
+        -3.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            6.590163934426229,
+            8.655737704918034
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            8,
+            12,
+            8.655737704918034
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            6.590163934426229,
+            8.655737704918034
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            8,
+            12,
+            8.655737704918034
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            6.590163934426229,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            6.590163934426229,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "080a283f-f043-48cb-a849-00f4f043292e"
+    },
+    {
+      "name": "金铸枪口制退器",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.9,
+        7,
+        -12.4
+      ],
+      "to": [
+        9.1,
+        9.8,
+        -10
+      ],
+      "autouv": 0,
+      "color": 7,
+      "origin": [
+        8,
+        8.4,
+        -11.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            4.714285714285712,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            5.142857142857142,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            4.714285714285712,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            5.142857142857142,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            4.714285714285712,
+            6.857142857142857
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            4.714285714285712,
+            6.857142857142857
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f92a4243-1445-458b-ad6f-e7c81445a5ee"
+    },
+    {
+      "name": "枪口辉光核心",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.3,
+        7.6,
+        -13
+      ],
+      "to": [
+        8.7,
+        9.1,
+        -12.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        8.35,
+        -12.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            11.599999999999998,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            7.399999999999999,
+            8,
+            10.600000000000001,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            11.599999999999998,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            7.399999999999999,
+            8,
+            10.600000000000001,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            11.599999999999998,
+            12.26666666666667
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            11.599999999999998,
+            12.26666666666667
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "4e75839e-868d-4bf6-a8f8-e868868d6c59"
+    },
+    {
+      "name": "光学瞄具支架",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.4,
+        10.4,
+        4
+      ],
+      "to": [
+        8.6,
+        11.4,
+        7.8
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        8,
+        10.9,
+        5.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1.894736842105262,
+            2.1052631578947367
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            6,
+            2.1052631578947367
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1.894736842105262,
+            2.1052631578947367
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            6,
+            2.1052631578947367
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1.894736842105262,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1.894736842105262,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "9c49304d-cae1-4315-a6a8-0358cae13378"
+    },
+    {
+      "name": "瞄准镜蓝晶目镜",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.1,
+        11.1,
+        2.4
+      ],
+      "to": [
+        8.9,
+        12.6,
+        8.6
+      ],
+      "autouv": 0,
+      "color": 2,
+      "origin": [
+        8,
+        11.85,
+        5.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            7.741935483870968,
+            9.935483870967742
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            8,
+            12,
+            9.935483870967742
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            7.741935483870968,
+            9.935483870967742
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            8,
+            12,
+            9.935483870967742
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            7.741935483870968,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            7.741935483870968,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f9c14433-7542-4ff7-ac83-ebc47542b05a"
+    }
+  ],
+  "outliner": [
+    "46dcddd5-16ac-4f35-a070-52e016ac8f98",
+    "89299b72-1056-4a8a-a97f-01f810569aed",
+    "692fd952-43d8-44aa-aaf7-0df843d8d50d",
+    "8989a544-af15-41b0-a69c-e4f4af154213",
+    "12bfc1ef-c3a0-4a07-a11f-9be8c3a05a6a",
+    "4dbda898-2a2b-4f88-a796-07102a2bafeb",
+    "b6fbac75-c7f9-4001-a102-ac74c7f90064",
+    "ab3ab617-7932-446f-a208-c278793274d2",
+    "bb81a42f-42f3-4f53-a972-4b7c42f3efb6",
+    "72350897-7283-4c1b-a0b6-048c72830c7e",
+    "16b49c99-d06d-4db9-a6d9-2120d06dbe1c",
+    "2478938b-93f5-46e7-a78d-256c93f5b74a",
+    "5f891939-2d05-4a41-a28c-63782d057aa4",
+    "4d2ee070-d440-4748-a96e-9738d44077ab",
+    "080a283f-f043-48cb-a849-00f4f043292e",
+    "f92a4243-1445-458b-ad6f-e7c81445a5ee",
+    "4e75839e-868d-4bf6-a8f8-e868868d6c59",
+    "9c49304d-cae1-4315-a6a8-0358cae13378",
+    "f9c14433-7542-4ff7-ac83-ebc47542b05a"
+  ],
+  "textures": [
+    {
+      "path": "ancientgold_rifle_0.png",
+      "name": "ancientgold_rifle_0.png",
+      "folder": "item",
+      "namespace": "cosmetics",
+      "id": "0",
+      "width": 64,
+      "height": 64,
+      "uv_width": 64,
+      "uv_height": 64,
+      "particle": true,
+      "visible": true,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "b20d4080-912e-4d9c-a323-4d1c912e0dff",
+      "source": "data:image/png;base64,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"
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

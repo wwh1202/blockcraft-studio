@@ -1,0 +1,6 @@
+{
+  "name": "BlockCraft Studio",
+  "description": "Minecraft 1.21.11 3D Model & CustomCrops v3.6.58 Resource Pack Studio with AI generation, live Three.js viewport, pixel painter, and Blockbench .bbmodel export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

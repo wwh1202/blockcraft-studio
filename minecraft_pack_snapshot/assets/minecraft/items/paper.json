@@ -1,0 +1,132 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 40000,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancient_gold_gunner_set"
+        }
+      },
+      {
+        "threshold": 40010,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_rifle_0"
+        }
+      },
+      {
+        "threshold": 40011,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_sword_1"
+        }
+      },
+      {
+        "threshold": 40012,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_bow_2"
+        }
+      },
+      {
+        "threshold": 40013,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_crossbow_3"
+        }
+      },
+      {
+        "threshold": 40014,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_trident_4"
+        }
+      },
+      {
+        "threshold": 40015,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_pickaxe_5"
+        }
+      },
+      {
+        "threshold": 40016,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_axe_6"
+        }
+      },
+      {
+        "threshold": 40017,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_shovel_7"
+        }
+      },
+      {
+        "threshold": 40018,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_hoe_8"
+        }
+      },
+      {
+        "threshold": 40019,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_scythe_9"
+        }
+      },
+      {
+        "threshold": 40020,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_hammer_10"
+        }
+      },
+      {
+        "threshold": 40021,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_spear_11"
+        }
+      },
+      {
+        "threshold": 40022,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_shield_12"
+        }
+      },
+      {
+        "threshold": 40023,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_elytra_13"
+        }
+      },
+      {
+        "threshold": 40024,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_totem_14"
+        }
+      },
+      {
+        "threshold": 40025,
+        "model": {
+          "type": "minecraft:model",
+          "model": "cosmetics:item/ancientgold_crystal_15"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/paper"
+    }
+  }
+}

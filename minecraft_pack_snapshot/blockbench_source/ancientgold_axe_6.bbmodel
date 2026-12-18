@@ -1,0 +1,1363 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "ancientgold_axe_6",
+  "model_identifier": "cosmetics:ancientgold_axe_6",
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "resolution": {
+    "width": 64,
+    "height": 64
+  },
+  "elements": [
+    {
+      "name": "斧尾破甲锥",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.5,
+        -0.4,
+        7.5
+      ],
+      "to": [
+        8.5,
+        0.8,
+        8.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        0.2,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            11,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            8,
+            11,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            11,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            8,
+            11,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            11,
+            14.666666666666666
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            11,
+            14.666666666666666
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "71f77bb7-d80a-42bf-a9fd-9908d80ae322"
+    },
+    {
+      "name": "战斧尾金座",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.8,
+        0.5,
+        6.8
+      ],
+      "to": [
+        9.2,
+        2.3,
+        9.2
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        8,
+        1.4,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            12,
+            6.000000000000001
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            0,
+            12,
+            6.000000000000001
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            12,
+            6.000000000000001
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            12,
+            6.000000000000001
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            12,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            12,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "31bbd878-a04a-4a04-a1f1-627ca04aba67"
+    },
+    {
+      "name": "暗钢战斧长柄",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.3,
+        2.1,
+        7.3
+      ],
+      "to": [
+        8.7,
+        16.8,
+        8.7
+      ],
+      "autouv": 0,
+      "color": 2,
+      "origin": [
+        8,
+        9.450000000000001,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            0.5714285714285712,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            2.7142857142857144,
+            8,
+            3.2857142857142856,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            0.5714285714285712,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            2.7142857142857144,
+            8,
+            3.2857142857142856,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            0.5714285714285712,
+            8.761904761904761
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            0.5714285714285712,
+            8.761904761904761
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "34bfcb4a-a523-4dca-a19c-7680a523be2d"
+    },
+    {
+      "name": "斧柄中段束环",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.05,
+        7.4,
+        7.05
+      ],
+      "to": [
+        8.95,
+        8.6,
+        8.95
+      ],
+      "autouv": 0,
+      "color": 3,
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            12,
+            5.052631578947367
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            0,
+            12,
+            5.052631578947367
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            12,
+            5.052631578947367
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            12,
+            5.052631578947367
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            12,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            12,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "26baad03-a3ef-4787-a555-7a84a3efd7ea"
+    },
+    {
+      "name": "斧顶金矛冠",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.1,
+        16.6,
+        7.1
+      ],
+      "to": [
+        8.9,
+        19,
+        8.9
+      ],
+      "autouv": 0,
+      "color": 4,
+      "origin": [
+        8,
+        17.8,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            10.500000000000004,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            6.749999999999998,
+            0,
+            11.250000000000004,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            10.500000000000004,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            6.749999999999998,
+            0,
+            11.250000000000004,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            10.500000000000004,
+            6.000000000000006
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            10.500000000000004,
+            6.000000000000006
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "30697a5e-320a-4196-a263-5bc8320a21f9"
+    },
+    {
+      "name": "斧首重金套箍",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.65,
+        12.6,
+        6.4
+      ],
+      "to": [
+        9.35,
+        16.8,
+        9.6
+      ],
+      "autouv": 0,
+      "color": 5,
+      "origin": [
+        8,
+        14.7,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            9.857142857142856,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            6.714285714285715,
+            0,
+            11.285714285714285,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            9.857142857142856,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            6.714285714285715,
+            0,
+            11.285714285714285,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            9.857142857142856,
+            6.095238095238092
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            9.857142857142856,
+            6.095238095238092
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "de2b32c5-61ae-4875-af85-aab061ae98d8"
+    },
+    {
+      "name": "斧颈全包厚钢座",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        6.9,
+        13.1,
+        4.4
+      ],
+      "to": [
+        9.1,
+        16.3,
+        7.2
+      ],
+      "autouv": 0,
+      "color": 6,
+      "origin": [
+        8,
+        14.7,
+        5.800000000000001
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            0,
+            14.749999999999998,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            12,
+            0,
+            15.499999999999998,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            0,
+            14.749999999999998,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            0,
+            15.499999999999998,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            12,
+            0,
+            14.749999999999998,
+            6.999999999999997
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            0,
+            14.749999999999998,
+            6.999999999999997
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "4e00ccd6-4f44-42ba-a144-1e6c4f44d31d"
+    },
+    {
+      "name": "上肩弯弧斧背",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.35,
+        15.6,
+        1.8
+      ],
+      "to": [
+        8.65,
+        18.2,
+        5.2
+      ],
+      "autouv": 0,
+      "color": 7,
+      "origin": [
+        8,
+        16.9,
+        3.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2.2941176470588247,
+            6.117647058823528
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            6,
+            6.117647058823528
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2.2941176470588247,
+            6.117647058823528
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            6,
+            6.117647058823528
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2.2941176470588247,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2.2941176470588247,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "506dde5e-5209-4ac2-a264-249c5209fb25"
+    },
+    {
+      "name": "单面阔弯主斧体",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.45,
+        10.8,
+        1.6
+      ],
+      "to": [
+        8.55,
+        16.4,
+        4.9
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        13.6,
+        3.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1.1785714285714295,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            1.2321428571428563,
+            0,
+            4.767857142857144,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1.1785714285714295,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            1.2321428571428563,
+            0,
+            4.767857142857144,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1.1785714285714295,
+            4.714285714285716
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1.1785714285714295,
+            4.714285714285716
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "9db0c189-2a4f-4c59-a7ff-1dd02a4fdcbc"
+    },
+    {
+      "name": "下颌收弧斧跟",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.55,
+        9.6,
+        2
+      ],
+      "to": [
+        8.45,
+        11.4,
+        4.2
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        8,
+        10.5,
+        3.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            0,
+            13.636363636363635,
+            6.545454545454548
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            12,
+            0,
+            16,
+            6.545454545454548
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            0,
+            13.636363636363635,
+            6.545454545454548
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            0,
+            16,
+            6.545454545454548
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            12,
+            0,
+            13.636363636363635,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            0,
+            13.636363636363635,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b940f511-e580-49ed-acc0-6cfce5809a50"
+    },
+    {
+      "name": "月牙流光斧刃",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.76,
+        9.4,
+        0.5
+      ],
+      "to": [
+        8.24,
+        18.6,
+        2.1
+      ],
+      "autouv": 0,
+      "color": 2,
+      "origin": [
+        8,
+        14,
+        1.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            6.5,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            8.478260869565217,
+            8,
+            9.521739130434781,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            6.5,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            8.478260869565217,
+            8,
+            9.521739130434781,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            6.5,
+            9.391304347826086
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            6.5,
+            9.391304347826086
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "b1a4c7e9-2b47-424d-aae3-35a42b47f2b0"
+    },
+    {
+      "name": "斧面符文晶徽",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.05,
+        13.4,
+        2.5
+      ],
+      "to": [
+        8.95,
+        15.4,
+        4.2
+      ],
+      "autouv": 0,
+      "color": 3,
+      "origin": [
+        8,
+        14.4,
+        3.35
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            11.7,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            8,
+            11.100000000000001,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            8,
+            11.7,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            8,
+            11.100000000000001,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            11.7,
+            14.8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            11.7,
+            14.8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "c29ab3c7-7717-4073-a58d-d3b4771760d6"
+    },
+    {
+      "name": "斧背平衡钢座",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.1,
+        13.6,
+        8.8
+      ],
+      "to": [
+        8.9,
+        15.8,
+        10.6
+      ],
+      "autouv": 0,
+      "color": 4,
+      "origin": [
+        8,
+        14.7,
+        9.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            0,
+            15.272727272727273,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            12,
+            0,
+            15.27272727272727,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            0,
+            15.272727272727273,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            0,
+            15.27272727272727,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            12,
+            0,
+            15.272727272727273,
+            6.545454545454539
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            0,
+            15.272727272727273,
+            6.545454545454539
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "ada8175e-2164-4536-accc-a2682164b599"
+    },
+    {
+      "name": "斧背平衡刺",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        7.5,
+        14.1,
+        10.2
+      ],
+      "to": [
+        8.5,
+        15.3,
+        12.8
+      ],
+      "autouv": 0,
+      "color": 5,
+      "origin": [
+        8,
+        14.7,
+        11.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2.3076923076923066,
+            3.6923076923076934
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            6,
+            3.6923076923076934
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2.3076923076923066,
+            3.6923076923076934
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            6,
+            3.6923076923076934
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2.3076923076923066,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2.3076923076923066,
+            8
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "58814cf7-2886-4947-a007-95b02886d9aa"
+    }
+  ],
+  "outliner": [
+    "71f77bb7-d80a-42bf-a9fd-9908d80ae322",
+    "31bbd878-a04a-4a04-a1f1-627ca04aba67",
+    "34bfcb4a-a523-4dca-a19c-7680a523be2d",
+    "26baad03-a3ef-4787-a555-7a84a3efd7ea",
+    "30697a5e-320a-4196-a263-5bc8320a21f9",
+    "de2b32c5-61ae-4875-af85-aab061ae98d8",
+    "4e00ccd6-4f44-42ba-a144-1e6c4f44d31d",
+    "506dde5e-5209-4ac2-a264-249c5209fb25",
+    "9db0c189-2a4f-4c59-a7ff-1dd02a4fdcbc",
+    "b940f511-e580-49ed-acc0-6cfce5809a50",
+    "b1a4c7e9-2b47-424d-aae3-35a42b47f2b0",
+    "c29ab3c7-7717-4073-a58d-d3b4771760d6",
+    "ada8175e-2164-4536-accc-a2682164b599",
+    "58814cf7-2886-4947-a007-95b02886d9aa"
+  ],
+  "textures": [
+    {
+      "path": "ancientgold_axe_6.png",
+      "name": "ancientgold_axe_6.png",
+      "folder": "item",
+      "namespace": "cosmetics",
+      "id": "0",
+      "width": 64,
+      "height": 64,
+      "uv_width": 64,
+      "uv_height": 64,
+      "particle": true,
+      "visible": true,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "1338cd1c-1081-4684-a3b9-eb98108126e7",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAQAElEQVR4AbxbC5hVVRld59x7Z3BQUKRCBAxBSRHTgSwrQy2zTDLtnTqUUV9fKVaMiYoUqYkl9vyqLxB08Jnmi3yFpqmICPhCfOPIgDAgzgyvYWbu47TWnjl3zt333HPPXMT57n/P3vvsvc/5117/Y+8L7so3Nnt7Urx3HvCCknvuNC8omVvg7Y60P3iY1/HMdzxdv167ryepqh7gxRUX/Bs9dCD2hLzeuI2z87PfeKBHvGETEBRnbC0qlZVLODc/zjDOMaoWhx1aY2T66Xsj1a9/WYEHGAA4x/v2cff9UeGzDji9sP4+1953AKRfEQhqfA/kostP6PMs7kcWHYfUksk9UofUsh+xXIfH6vYOldQTZyG19PuUKUg9eQ5SS3ld9uM+P7hgwB5gwbQvOgWPKFUhA/jRXTcJOCx7NIxcGqX/eN+/6fAhXgbI7PBbiq7e238ralNDEQsqBGHyRRs1XV76ygIXRmkq4U8hZRJ7+bXiq/obgAiErhK1Ffcs21IEQtkRfesQhwUu0js5K1cyvZ0ruQtwEoAXwYBclv3a2ScHSPlcF5DtRNRfrmN51O3eexWyoHeC7lJfWOAikQI8KuXyKjOQMh6V656r+Fur7RAwKa4x6puLBqB4kt6WIhZUAMId8/7eO6FVKscCFxm+vJSRZMiGbAcBIb2tifJVmYhYAoIg4BLV0f17BubaSr9kEQg9Y96Pi8u353OojK+4Wd0IE3DoLEX9DM2gayuQIWCcIc4nCoSC8RWw4MoZjxRMEdcMXORIdymkFdU1J4cYwYAsFVc/mYuYIJMQeAWP763kXrm7txJRKmJBTBDuXs33j5hXt6LMwHW6mK4aBcgCKSVKa3U1MkwUJmX7aYa+LJ2mwBB4YX1D2qJYUARCyPiopkpYQBOg4nJksmclx4oGMoNSTxJAUl7xP1kDyAEKkFL91b7zTn3nJQqEfCcVYrJAXctJKRa4cBNAogqQQlmGNNFaDrHUjFpxjXE5Rk5TdcOgUgN62jcWgtDTWnQpYkEMEOoXDimax28o5wvoA+jwpIQUFwNEfzHCn8G+ykfIb4j+xhwYBVDeDoum2UNRwTYD+7l23e1KMwfQShoT4G0B4ZdZLf7QQYr2BggyxjCHobS4Y3GLxYL30hTm3M/3Kn5iQUuYGbhVCYedKLRrz9g/3YIYwdawj/p4orxAku0LCJXDOoe1WSCEdVFbJaagcRKbBVFm4GZyHjzavEfaO4rxVMaLAMBxSXn2gZyhvL/GUvTgSiSKBUUglHlAJSxwdzHsO/TmjuPCX1mjZImHeaI/HHhMgjxjOrJ/sqZE/9BmiwVRIBSMj+EQC/oHKqVY4FYzsfO62qg8Yzop7ZHSRrHA4GDRIVDszCYHjvyFQqYYwZY+fSwQSo0tYkFMEGwzCM4f9AXuTgYBJBjPdTpGRRzHAaQkwv88bpYc0Z9Jk7cb1Ldnj80Ce6BVjzKDMBa4VWKvbJ7K0xnAM9tja9ZglV7fI/2hEEiRUwQIGir4s1hQCoQ9wQL/bd0umbB2eAJBsZ1mEHXCA0N72o3xBRosBP3pKrhaIJSaoS8gRLHAn983A3dXl+InV1AKidoCQ0r6PcOuoj5NATocISOg8BnWr4K2UiyoYCozxPYFthm4Ur87pLG/FJLypDZr4Z/ONqbNXHkBIOXVV+YT3jteq8WCUiDYLDjm2ANLzh+HBaMHdsFNMwyaFZQJMBqYGaWcKYR80flBDFDabBQnhAItpOueaLJBqOQZQRaYMAh5fSZCkCJpbo+p4IlfOwgnnnEgTvzKB3DiaYO7hXUIKPNUmo2cn/YOMh/TthtfMVlQyRNsMwjO4Wa4gGDsh3Z3OgzVibBxhMwLpKAUVl10N6tO+jtSngNNG+vBGXenHBOEuCyIMgOfBd1OUIoYOtOjS2EBYtpoH6prlQWGtsumHwFQu+zf4WGq2LM7ilcwNi4I/tSlWOC61MUwQCFQJiDFXZ4RCAT5ArWpLhaojwCQiPYCRm3q5z8p5Oq8tQLe6mfiyUOXwlm/Ii/ei1OA1pWh0rz8bfO0tg1rkO7YGSqz79yBl19rN+Kt4TsEZOPWNNwsmXzHgq24ad423Da3Gbf8413KZtw4byv+Nb8FN8zdihvZdv3fNuH6uTvQwPqd8zbjtgU7sXBuG8dtxe0LtuP+JeuKxLwdv5bf8Cz0S25cWX7t3XBeIgg9gsXfB9YRBEuGnH0FZwfSu3iaTT1kobaovnpdByQTzmpE6zNv5uXFWUm4dyWOQe7UU7C+9lg0HnUsZjUNwqy1g3A5rzMaB+G85TU49+ka/HRFt5zP+jlLa/DDp2owleWf8N4PWK47tRZh8tb41zHp8E589pAOrJiSweljO/GZg3eZ8v5TX0fd0Z2mPHFUB750WHf5eJbXfOxR/HXsWgxqXYORO9/EXxMX4qAV9RjzXD3W7PMN7L90GkY/W4/Wlo1obe2WLa2bIXmjqQlBeWBVM3zJfm8TgkKjBwZ/+CCMHDPIyIjhH0RQUtU1qFSE/rGLR6B2LLD4zBQWbsng4EM9tPwwh0d2ZjF53XBcd1oSt7Zk8ImjgEXfTOK7ozsxsdbBO4MOxi1srz0CuPmMJB5m/5fPzOB69j9n/XCMOxyY2D9hGOB/5bi1lwzoX41tOzpjiesP9q9TvjPKL5rr0UcONtdKv+Rjfjk2iYtXpfHwJ7L43UdTOGlZAp0MHlez/KvVGexf5eDej2Xxp9czmLQ8AfX/+XNpHNDPweVHpHBkvw65YLzQ0Q+/ezWDmoSD2Uem0HDfi5W+Vn5cEQC6Y4Ogtkpl5icTRgGZqBS45jVGFk528WFJo/Ad4zP4xUeSqHs+ibd3ebhiXAp/YB9F2gVHZjCLAH39mSTqxyShsVkCJ4AEipeo5ky9n5TLm73VWKVQAOyRu8OCP63M4gerkriyR7Ed1H8OV14KbOn0zKrWP58G2YuruKqXv5TBfCquPl94OoEU3/DSw5P47SsZtHDfctPRGQOQ7k0++RD7VfP1YR8akC9HFdwFd70aet9mQaUgrN3m4bxDkrji5QzepQK312bwG5anEJRfk96/52r3oymLBQJFSoopF76Qxn4pB2KKVv6GozLGHD5P81Hy9luC1fDwOmTBwQEN+soC4hsYbRVtEKzbsapzTkjiAq7wrVy5y6jwN0jnTi73VILyZ9p8c4eHeyZkMZsr/CXa/zVHpXAN7XxIPwcX0UwEyvY0DFOmcR6BInMQiI+e2RT5DnFYYAC44Z+rIyfyb1bCgpNrGjG8xjEKaFUHpoBZY1OGBXPHZQztT1uRQIbmKzOZ8WIabxMU2b/Kn30qYZxi91gHl9AcBIoOcuY3f8p/tYJrX1hgACgYbVVsFvQVhFMeHwGt9mW0bTlCmYMUaGcGJqr/cnUa+yQdzKBiV5EFYoPs//SVCXRkgd+TERorXyDz+TXnUaQQC2QCel3bDNTmSzkW5AGYd9Maf0zR1QahqENEw/njE5CS29IeHjgmi0u5wl+jGSi8KTRKed/+Hc4jUP7yRgYDCIrCpBzkbfQb6i/7r6HJK1LIKaJ9E0fs3icPgKaJAkH3fekLC+asyOLO8VkT/898Lolq18HMntXel06u4aMZyLYVBgWEfIGeM41hT0whDsZ8xA61a+V/xhxBTrFu0gQ1GUnnClRh9KBNmTvRX25zc0d0j567NgvigrBhe3eoU8LzDsOeqK5VvZFeXQp/jjY+sr9j4rycYprv/Y8jMiZqnEyPr4RnOiOCbF6MEChKnMSUhkUr0ba9/PtHmUEhbFQ2igU2COxe9qMooNjO5A2+AqK9FFC7lD93dBLK/OQUFfOleBtDprLGC+j5pbyc4myGz7PIIoEo88E+BxY8vxIWGAAee76zYKIoEIId47Bg9rIstjNwy44V87/3QtJ4dSnfxXDoO0UBJFDEjgP3cozJiBEPfjwL5Qsat4WgiDWKDim++aPfKu23gu+pcikWcBrdBp59YUt3ocy3zYJyIDxyQpMJdVpVOn787NAk/sj4v42g3MX4P4cxX75Bq/0LUp2Y4KfsI6p30BwEytXso9cSg8QURQqF0uPnl8/2yoXEPAB6QFCiWGCDEBxnlx9sHwkpKbuVA7uEm6JrGf+VyQmUDYz5F3IvoNUexpV/iBsmRQ2t+AV0hAJlI/sIOIEygI5ToFxJc4BOqKwH2mZg3S6qFgBgsyAKhOBMUSy4+LEMRN3pPVldf7p1KaBwKNor5muFZf/KF85YmeTOzzFMUagTcItpBhcRuK/y3q+4s5T5KK2umzQ+/xrrN/EwN18LL4SZQQEAGmaDoLYwsVlQCoQaKqytrlZeGxiT25PSjIZmS6tVFRACRY5NDk9KChSFOrFDkWIvdtIuUCEwybf+D0FpuPf5sFeDzYIoM+BUoXPkG6NYYIOQHxQozOB2WJlbFTUW7bvtHyY3kMICRfSWwh/q55jNj0BR1ihQZPNDaRrKHbQ11pnCdJqMNlNesn/gSUAlLAgFwGZBFAjBNwhjwc//mzaHH1o9sUD2rxX+Ire6NVxVgaLoQJ8I3dOucTLPBmT/Uv4D1Y7JEQSKVl6gCIhN9AuTTx4dfHxkuRQLQgHQTDYIagsTmwU2CAOq3Xz8ZzZssjqFMe32FM9lz4rxWtWvcFOkUy5lgdMZEYgPbuYuUjs/2f8l9CPyC2KH0uFzhiwJeyXTZpuBaez5CvqCkgD09M1f4rIgP6CnsPSkJnOY8e1neajBPXw9ExvZs2ivVZUyWlVtePbnaisEzqDDu4/7BoXGU7lF7p+EyR2UMmtanSLp1Oj4W8eoWiBRZhDGgkgAbBaUAiGKBZ96aAQU87W315ZWhx86G9Ahh3yDMj/5hV1MEs7nGYFA8eO/qD6I54VqVyhVNFAipC2ytK6bOFiXkhLFAn9QJADqZIOgtjCJAkE7OYWx+7mqKmvjox+VRGPtETq57f03D0VFe/kGJTyi/VbajHIHgbKLfXymyDTElIZ7wv8fQhQL/Hf3zaAsAP4A/1qKBf59+zqTUUAKcCGN/QsIugXIzsUI0Vmrqmggv6BzQeUI2hQpKZK/0Jmi/IVAkfICSHPC4d7YfqBVt1lgm0EsAGwWlALBZkGqqguXPZnF2fTqs3gcpiNt7fP9/F8eXquqcDiCp0ZaVQF0N1NkRQ2xoT0Dc6aoMLk3fcEtdIoCRU6xblKtpW5vNS4LYgHQO235kg1CTRWgkCbFtKry6rJt/6hbUUAHIdoRalV1RiBQtP/XvkBnhFJe5wbKFE/i9ln9BVDD4sbyLxTSI8iC2ADEZYH9vGkTEuZQVNmgssBTGP9z/MnoUh6KCJR9eEa4iPavVdU9ZX5SuIbsVhQQKFV8S4EisIaRKTpcVb7w6Nkb7MeF1m0zCHbi1MFqdDkuCEEW6FDUT2Au43neAXs55lBUdi5Q5OHP5h5foVGHHxcwTCop0t5AG6EvMzfQygsgAeGHT0WNUoeivhZRZuCzoE8A+BPHtJG83wAAAUZJREFUufogjLt3uPlRRJRWPJfCWtWunq2uzKGF3l5Jjhih/b+SItm4jsAVNRQmq5hKa2+grFE5hdobFq+N8yqmT9o6MjON/DIAtG3k7+ud7UjHkKeXN6Fp3ea8zLxqKRpfbQkVzo+r+buAsjed8F7HX3y0mdHhpry9nN8OLreOwwXKECZCoroU1gord7iCrFGKrL2ATERzql1bZuif87DhzfWtWNPYFir/e6oJbza1Gtm4YQOConYDQLqjHTTL2NK8sQPvvrstL1dfuxyNb7QUyVcnjkL9IxlMSz+FoRsSGHhuI1bc1oIxm5M4bupKPH7tKsx2l+HT9a9h4NQNqFmbMO23z9+MUZuSyK56Ag8sbMZ5i6px3IzNWLJwHfZWn+nrMTO3DHWnjAP1RzLhYtTIfUvKwSP2g2TwkGE4YOjQvIz58ED8HwAA//9eURXQAAAABklEQVQDAHrAnQGQp3kXAAAAAElFTkSuQmCC"
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}
